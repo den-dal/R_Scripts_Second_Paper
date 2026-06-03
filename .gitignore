@@ -1,0 +1,23 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Quarto / RMarkdown cache
+_cache/
+_cache_html/
+
+# Large sequencing files (optional)
+*.fastq
+*.fastq.gz
+*.bam
+*.sam
